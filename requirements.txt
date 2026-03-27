@@ -1,0 +1,6 @@
+python-telegram-bot
+yfinance
+schedule
+pytz
+ollama
+python-dotenv
